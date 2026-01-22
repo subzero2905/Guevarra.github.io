@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>OlympiaVerse</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .hero {
+            background: linear-gradient(to right, #0085c7, #000, #df0024);
+            color: white;
+            padding: 80px 20px;
+        }
+
+        .ring {
+            width: 60px;
+            height: 60px;
+            border: 5px solid;
+            border-radius: 50%;
+        }
+
+        @media (max-width: 576px) {
+            .ring {
+                width: 45px;
+                height: 45px;
+            }
+        }
+
+        .blue {
+            border-color: #0085c7;
+        }
+
+        .black {
+            border-color: #000;
+        }
+
+        .red {
+            border-color: #df0024;
+        }
+
+        .yellow {
+            border-color: #f4c300;
+        }
+
+        .green {
+            border-color: #009f3d;
+        }
+
+        .card {
+            transition: box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        footer {
+            background: #222;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">🏅 OlympiaVerse</a>
+
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#sports">Sports</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#athletes">Athletes</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero text-center">
+        <div class="container">
+            <h1 class="display-4 fw-bold">OlympiaVerse</h1>
+            <p class="lead">Celebrating sports, athletes, and the Olympic spirit</p>
+        </div>
+    </section>
+
+    <section class="py-4">
+        <div class="container text-center">
+            <p class="mb-0">
+                OlympiaVerse is a front-end web project that showcases Olympic sports and athletes using
+                HTML, CSS, and Bootstrap. It focuses on responsive design and clean user interface
+                without using any backend or database.
+            </p>
+        </div>
+    </section>
+
+    <section class="py-4">
+        <div class="container">
+            <div class="d-flex justify-content-center gap-3 flex-wrap">
+                <div class="ring blue"></div>
+                <div class="ring black"></div>
+                <div class="ring red"></div>
+                <div class="ring yellow"></div>
+                <div class="ring green"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="sports" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4">Olympic Sports</h2>
+
+            <div id="sportsCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner text-center">
+
+                    <div class="carousel-item active">
+                        <div class="card mx-auto" style="max-width:300px;">
+                            <div class="card-body fs-4">🏊 Swimming</div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="card mx-auto" style="max-width:300px;">
+                            <div class="card-body fs-4">🏃 Athletics</div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="card mx-auto" style="max-width:300px;">
+                            <div class="card-body fs-4">🏀 Basketball</div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="card mx-auto" style="max-width:300px;">
+                            <div class="card-body fs-4">🤸 Gymnastics</div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="card mx-auto" style="max-width:300px;">
+                            <div class="card-body fs-4">⚽ Football</div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <button class="carousel-control-prev" type="button"
+                    data-bs-target="#sportsCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+
+                <button class="carousel-control-next" type="button"
+                    data-bs-target="#sportsCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section id="athletes" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Featured Athletes</h2>
+            <ul class="list-group list-group-flush text-center">
+                <li class="list-group-item">🇯🇵 Japan – Gymnast</li>
+                <li class="list-group-item">🇺🇸 USA – Swimmer</li>
+                <li class="list-group-item">🇯🇲 Jamaica – Sprinter</li>
+                <li class="list-group-item">🇫🇷 France – Fencer</li>
+            </ul>
+        </div>
+    </section>
+
+    <footer class="py-3 text-center">
+        <div class="container">
+            <p class="mb-0">© 2026 OlympiaVerse | Created by Clide</p>
+            <small>Final project for Mobile App Development (Front-End only)</small>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
